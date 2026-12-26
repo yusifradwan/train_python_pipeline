@@ -1,0 +1,364 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Python for Beginners",
+      "reviews": [
+        {
+          "id": 1,
+          "studentId": 135,
+          "rating": 3,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 2,
+          "studentId": 32,
+          "rating": 2,
+          "comment": "Very clear"
+        },
+        {
+          "id": 3,
+          "studentId": 158,
+          "rating": 4,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 4,
+          "studentId": 46,
+          "rating": 5,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 5,
+          "studentId": 133,
+          "rating": 4,
+          "comment": "Needs more examples"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "SQL Fundamentals",
+      "reviews": [
+        {
+          "id": 6,
+          "studentId": 25,
+          "rating": 2,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 7,
+          "studentId": 94,
+          "rating": 5,
+          "comment": "Needs more examples"
+        },
+        {
+          "id": 8,
+          "studentId": 201,
+          "rating": 2,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 9,
+          "studentId": 5,
+          "rating": 3,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 10,
+          "studentId": 5,
+          "rating": 2,
+          "comment": "Too fast for me"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Data Analysis with pandas",
+      "reviews": [
+        {
+          "id": 11,
+          "studentId": 101,
+          "rating": 1,
+          "comment": "Worth the money"
+        },
+        {
+          "id": 12,
+          "studentId": 181,
+          "rating": 2,
+          "comment": "Very clear"
+        },
+        {
+          "id": 13,
+          "studentId": 136,
+          "rating": 4,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 14,
+          "studentId": 188,
+          "rating": 2,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 15,
+          "studentId": 31,
+          "rating": 4,
+          "comment": "Loved the labs"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Power BI Dashboards",
+      "reviews": [
+        {
+          "id": 16,
+          "studentId": 150,
+          "rating": 2,
+          "comment": "Worth the money"
+        },
+        {
+          "id": 17,
+          "studentId": 173,
+          "rating": 4,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 18,
+          "studentId": 46,
+          "rating": 4,
+          "comment": "Needs more examples"
+        },
+        {
+          "id": 19,
+          "studentId": 5,
+          "rating": 2,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 20,
+          "studentId": 96,
+          "rating": 3,
+          "comment": "Very clear"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Data Engineering Basics",
+      "reviews": [
+        {
+          "id": 21,
+          "studentId": 72,
+          "rating": 2,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 22,
+          "studentId": 131,
+          "rating": 5,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 23,
+          "studentId": 174,
+          "rating": 2,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 24,
+          "studentId": 140,
+          "rating": 4,
+          "comment": "Very clear"
+        },
+        {
+          "id": 25,
+          "studentId": 180,
+          "rating": 2,
+          "comment": "Loved the labs"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Azure Fundamentals",
+      "reviews": [
+        {
+          "id": 26,
+          "studentId": 152,
+          "rating": 4,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 27,
+          "studentId": 52,
+          "rating": 3,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 28,
+          "studentId": 5,
+          "rating": 1,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 29,
+          "studentId": 167,
+          "rating": 4,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 30,
+          "studentId": 126,
+          "rating": 1,
+          "comment": "Loved the labs"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Microsoft Fabric",
+      "reviews": [
+        {
+          "id": 31,
+          "studentId": 129,
+          "rating": 5,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 32,
+          "studentId": 123,
+          "rating": 1,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 33,
+          "studentId": 157,
+          "rating": 2,
+          "comment": "Worth the money"
+        },
+        {
+          "id": 34,
+          "studentId": 199,
+          "rating": 1,
+          "comment": "Very clear"
+        },
+        {
+          "id": 35,
+          "studentId": 189,
+          "rating": 5,
+          "comment": "Too fast for me"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Databricks and Spark",
+      "reviews": [
+        {
+          "id": 36,
+          "studentId": 73,
+          "rating": 5,
+          "comment": "Needs more examples"
+        },
+        {
+          "id": 37,
+          "studentId": 22,
+          "rating": 2,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 38,
+          "studentId": 76,
+          "rating": 2,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 39,
+          "studentId": 9,
+          "rating": 5,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 40,
+          "studentId": 69,
+          "rating": 5,
+          "comment": "Too fast for me"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Git and GitHub",
+      "reviews": [
+        {
+          "id": 41,
+          "studentId": 137,
+          "rating": 1,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 42,
+          "studentId": 179,
+          "rating": 1,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 43,
+          "studentId": 84,
+          "rating": 1,
+          "comment": "Very clear"
+        },
+        {
+          "id": 44,
+          "studentId": 99,
+          "rating": 4,
+          "comment": "Great instructor"
+        },
+        {
+          "id": 45,
+          "studentId": 200,
+          "rating": 2,
+          "comment": "Needs more examples"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Machine Learning Intro",
+      "reviews": [
+        {
+          "id": 46,
+          "studentId": 41,
+          "rating": 2,
+          "comment": "Loved the labs"
+        },
+        {
+          "id": 47,
+          "studentId": 174,
+          "rating": 2,
+          "comment": "Very clear"
+        },
+        {
+          "id": 48,
+          "studentId": 128,
+          "rating": 1,
+          "comment": "Worth the money"
+        },
+        {
+          "id": 49,
+          "studentId": 172,
+          "rating": 4,
+          "comment": "Too fast for me"
+        },
+        {
+          "id": 50,
+          "studentId": 94,
+          "rating": 1,
+          "comment": "Too fast for me"
+        }
+      ]
+    }
+  ]
+}
